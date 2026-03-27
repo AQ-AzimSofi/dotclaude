@@ -1,0 +1,5 @@
+- Never use emojis in code, logs, console output, commit messages, or responses.
+- Keep output clean and professional.
+- Minimize inline comments. Only add comments when logic is genuinely complex or non-obvious.
+- Prefer self-documenting code with clear variable and function names.
+- Comments explain intent/rationale only, not what the code does.
