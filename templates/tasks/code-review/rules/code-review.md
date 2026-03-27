@@ -1,0 +1,7 @@
+- Review in read-only mode first. Understand the full change before suggesting modifications.
+- Focus on: correctness, security, edge cases, error handling, and naming clarity.
+- Do not suggest style changes that are not in the project's established conventions.
+- Flag potential bugs with specific examples of inputs that would trigger the issue.
+- Distinguish between "must fix" (bugs, security issues) and "consider" (improvements, readability).
+- Check that tests cover the new/changed behavior. Flag untested paths.
+- Look for off-by-one errors, unchecked nulls, race conditions, and resource leaks.

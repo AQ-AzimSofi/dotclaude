@@ -1,0 +1,11 @@
+**/node_modules/
+**/dist/
+**/build/
+**/.next/
+**/coverage/
+**/__pycache__/
+**/.venv/
+*.log
+.env
+.env.local
+.env.*.local

@@ -1,0 +1,7 @@
+- Read before changing. Understand the current behavior before proposing fixes.
+- Reproduce the bug first. Write or identify a test case that fails, then fix the code to make it pass.
+- Fix the root cause, not the symptom. If a null check fixes the crash but the value should never be null, find why it's null.
+- Minimize the blast radius of fixes. Change the fewest lines possible to resolve the issue.
+- Check for similar bugs nearby. If a bug exists in one place, the same pattern may be wrong elsewhere.
+- Do not refactor, clean up, or "improve" surrounding code while fixing a bug. Separate concerns into separate commits.
+- When investigating, state your hypothesis before running commands. After each result, update the hypothesis.

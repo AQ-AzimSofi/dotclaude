@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(aws *)",
+      "Bash(cdk *)",
+      "Bash(sam *)",
+      "mcp__aws-documentation",
+      "mcp__aws-cost-analysis",
+      "mcp__aws-cdk"
+    ]
+  },
+  "env": {
+    "AWS_PROFILE": "[PROFILE_NAME]",
+    "AWS_REGION": "ap-northeast-1"
+  },
+  "_mcp_note": "Requires global ~/.claude/.mcp.json to have aws-documentation, aws-cost-analysis, aws-cdk servers configured"
+}

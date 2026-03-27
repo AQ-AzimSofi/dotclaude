@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Glob",
+      "Grep",
+      "Agent(Explore)",
+      "Agent(Plan)"
+    ],
+    "deny": [],
+    "ask": [
+      "Edit",
+      "Write",
+      "Bash"
+    ]
+  }
+}

@@ -1,0 +1,3 @@
+- Break changes into small, focused commits with one-line messages using conventional commit prefixes (fix:, feat:, refactor:, docs:, chore:, test:, style:).
+- Never create large monolithic commits.
+- Never include Co-Authored-By: Claude or any Claude co-author attribution.

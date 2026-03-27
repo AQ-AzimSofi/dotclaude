@@ -1,0 +1,26 @@
+---
+paths:
+  - "**/*.tf"
+  - "**/*.tfvars"
+  - "**/cdk/**"
+  - "**/infra/**"
+  - "**/deploy/**"
+  - "**/pipeline/**"
+  - "**/.github/workflows/**"
+  - "**/Dockerfile"
+  - "**/docker-compose*.yml"
+  - "**/buildspec.yml"
+  - "**/taskdef.json"
+  - "**/appspec.yml"
+---
+
+- Environments must be promotable: dev -> staging -> prod. Never deploy directly to prod.
+- Environment parity: staging must mirror prod in architecture. Only scale and data differ.
+- All secrets go through a secrets manager (SSM Parameter Store, Secrets Manager, Vault). Never in env files, code, or CI variables.
+- Infrastructure changes must be reviewed the same as application code. No manual console changes.
+- Rollback strategy must exist before deploying. Know how to revert every change.
+- Health checks and alarms must exist before a deployment is considered complete.
+- Use immutable deployments (blue/green, canary, rolling) over in-place updates.
+- Log everything: deployment start/end, who triggered it, what version, which environment.
+- Database migrations must be backward-compatible. The previous app version must still work after migration runs.
+- Never delete or rename resources that other environments or services depend on without a migration plan.
